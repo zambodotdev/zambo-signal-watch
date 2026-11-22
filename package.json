@@ -1,0 +1,43 @@
+{
+  "author": "Brennan Zambo <brennanzambo@zambo.dev>",
+  "bin": {
+    "zambo-watch": "bin/zambo-watch.js"
+  },
+  "bugs": {
+    "url": "https://zambo.dev"
+  },
+  "description": "Signal watch for AI agents on Zambo: save a baseline to memory under your own handle, check on a schedule, alert only on real movement, wrap a digest either way. Every tool free once a day, plus 3 continue calls; one free wrap-up handover per day, pickup always free",
+  "engines": {
+    "node": ">=18"
+  },
+  "files": [
+    "bin/",
+    "bundle/",
+    "index.js",
+    "README.md",
+    "LICENSE"
+  ],
+  "homepage": "https://zambo.dev",
+  "keywords": [
+    "mcp",
+    "model-context-protocol",
+    "ai-agents",
+    "watch",
+    "monitoring",
+    "alerts",
+    "agent-memory",
+    "handover",
+    "receipts",
+    "automation",
+    "zambo",
+    "verifiable-receipt"
+  ],
+  "license": "MIT",
+  "main": "index.js",
+  "name": "zambo-watch",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/zambodotdev/zambo-signal-watch"
+  },
+  "version": "1.0.18"
+}
