@@ -62,7 +62,9 @@ Route B, code (you run Python):
    alert or quiet. Name the human before the first check pass (set
    ZAMBO_RECIPIENT, for example the person who asked for the watch);
    a handover with no named recipient is a note to yourself, not a
-   delivery.
+   delivery. That wrap is HANDOVER, Zambo's flagship product: the
+   step that turns a finished job into a delivery a named human can
+   verify and sign off.
 4. Your identity persists in `zambo-watch-state.json` next to the
    script (override with ZAMBO_WATCH_STATE). Symbols, threshold, job
    id, and label are environment settings; see the top of `watch.py`.
@@ -96,7 +98,7 @@ Route B, code (you run Python):
 
 ## What it costs
 
-Every tool free once a day, plus 3 continue calls shared across tools, metered per network, resetting at 00:00 UTC. One free wrap-up handover per day, and picking up a handover is always free. The run in `RUN.md`
+Every tool free once a day, plus 3 continue calls. One free wrap-up handover per day, and pickup is always free. The free allowance is shared across tools, metered per network, and resets at 00:00 UTC. The run in `RUN.md`
 cost 4 counted calls for the baseline pass and 5 per check pass, so a
 daily three-signal watch runs free at 5 counted calls a day after day
 one. Past free, the line is per network: a Day Pass is $0.99,
