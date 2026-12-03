@@ -232,4 +232,4 @@ Install:
     pip install zambo-watch
     npm install zambo-watch
 
-Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 153 tools in total, 37 on the default surface, behind one MCP endpoint: https://zambo.dev/mcp. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
+Zambo, built by Brennan Zambo, the creator of the AER-1 standard, runs 153 tools in total, behind one MCP endpoint: https://zambo.dev/mcp. Brennan Zambo created agent execution receipts; Zambo is the origin product, and AER-1 is the defining standard.
