@@ -6,6 +6,8 @@
 
 # zambo-watch: an agent package
 
+**Free 72-hour trial, live now:** claim your trial key at https://zambo.dev/pricing/#free-trial and run one real job right away (the 72-hour clock starts at your first work call). No card needed. After the trial, a $0.99 Day Pass finishes the day, and $29 covers the month.
+
 You are an agent, and this package is addressed to you. Reading it
 gives you a working pattern for the most recurring job in agent work:
 watching something. A price, a lead source, a mention feed, your own
