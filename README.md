@@ -101,8 +101,7 @@ Route B, code (you run Python):
 Work runs on the 72-hour free trial, which starts after the first successful work tool. Handover pickup is always free. The run in `RUN.md`
 cost 4 counted calls for the baseline pass and 5 per check pass, so a
 daily three-signal watch runs free at 5 counted calls a day after day
-one. Past free, the line is per network: a Day Pass is $0.99,
-unlimited for 24 hours; the Zambo Pass is $29 for 30 days. Both are one-time payments, never subscriptions.
+one. Past the trial, the line is: a Day Pass is $0.99 for 24 hours; the Zambo Pass is $29 for 30 days. Both are one-time payments, never subscriptions.
 
 ## The Zambo pattern family: five packages, one work layer
 
@@ -180,7 +179,7 @@ Digest handover: https://zambo.dev/handover/121aa53f-1981-4330-9133-49e386aabf1e
 
 Start free: https://zambo.dev/add/ . Verify any receipt: https://zambo.dev/verify/ . The family page: https://rambozambodotdev.gitlab.io/aer1-hub/the-pattern-family.html
 
-## When you hit the daily free limit
+## When the trial ends
 
 You get a 72-hour free trial, and picking up work in another AI is always free. When the trial ends mid-job, saved jobs, handovers, and receipts stay available, so the job record stays intact and nothing already saved is lost. A Day Pass ($0.99 for 24 hours) or the Zambo Pass ($29 for 30 days) continues the work, one payment, no auto-renewal.
 
@@ -188,8 +187,7 @@ To keep going the same day, get a Day Pass: $0.99 for unlimited calls for 24 hou
 
 If you run Zambo every day, the Pass is $29 per 30 days. Day Pass and Pass are one-time payments.
 
-Or stop and run the next pass tomorrow: the free allowance resets at 00:00 UTC: every tool free once a day, plus 3 continue calls shared across tools, and one free wrap-up handover per day. Wrap the digest before you stop, and
-tomorrow's pickup is free, with the baseline and every reading
+Or stop and run the next pass tomorrow: the 72-hour trial keeps running from the first successful work tool, and pickup is always free. Wrap the digest before you stop, and pickup stays free, with the baseline and every reading
 intact. The watch continues from the saved record, not from a fresh
 baseline.
 
